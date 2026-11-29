@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101519">
+  <title>CS2 Server Desk 1.3.0</title>
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/desk.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="frame top">
+      <a class="brand" href="#session"><span class="mark">CS</span><span><strong>CS2 SERVER DESK</strong><small data-text="subtitle"></small></span></a>
+      <div class="toolbar">
+        <span id="indicator" class="indicator"><span></span><b></b></span>
+        <button id="toggle-server" class="primary" data-text="start"></button>
+        <button id="language" class="quiet" type="button"></button>
+      </div>
+    </div>
+  </header>
+  <nav class="tabs" aria-label="Pages"><div class="frame">
+    <button data-page="session" data-text="session"></button><button data-page="setup" data-text="setup"></button>
+    <button data-page="players" data-text="players"></button><button data-page="log" data-text="log"></button>
+  </div></nav>
+  <main class="frame">
+    <div id="notice" role="status" aria-live="polite" hidden></div>
+    <section id="session"></section>
+    <section id="setup" hidden></section>
+    <section id="players" hidden></section>
+    <section id="log" hidden></section>
+  </main>
+  <footer class="frame"><span data-text="localAdmin"></span><span id="updated"></span></footer>
+</body>
+</html>

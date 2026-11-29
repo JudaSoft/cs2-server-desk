@@ -1,0 +1,10 @@
+/dist/
+bin/
+obj/
+*.user
+*.log
+*.pdb
+.vs/
+.env
+.env.*
+profile.xml
