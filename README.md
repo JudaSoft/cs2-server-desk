@@ -1,42 +1,44 @@
 # CS2 Server Desk
 
-כלי Windows להפעלת שרת CS2 פרטי ולניהול שלו בעברית ובאנגלית. הממשק נפתח בדפדפן המקומי ומתאים את עצמו לרוחב החלון. אפשר להגדיל או להקטין עם `Ctrl +` ו־`Ctrl -`, ולהחליף שפה בכותרת.
+**English** | [עברית](README.he.md)
 
-## הפעלה ב־Windows
+A Windows tool for running and managing a private Counter-Strike 2 server, with a bilingual interface in English and Hebrew. The interface opens in your local browser and adapts to the window width. You can zoom in or out with `Ctrl +` and `Ctrl -`, and switch the language from the top bar.
 
-1. חלץ את חבילת ה־ZIP מדף הגרסאות והפעל את `CS2 Server Desk Web 1.3.0.exe`. אם סגרת את הלשונית, פתח אותה שוב מסמל הכלי באזור ההודעות של Windows. [הורדת הגרסה](../../releases/latest)
-2. ב־**הגדרות שרת** בחר מפה, מצב משחק, מספר מקומות והגדרות בוטים. **הפעלת שרת** מתחילה את הסשן.
-3. ב־**סשן נוכחי** העתק את פקודת החיבור. ב־CS2 הפעל את קונסולת המפתחים דרך **Settings → Game → Enable Developer Console**, פתח אותה והדבק את הפקודה.
+## Getting Started on Windows
 
-בהפעלה הראשונה הכלי מחפש את CS2 בספריות Steam. אפשר לבחור או לשנות את תיקיית ההתקנה בהגדרות השרת. אם כבר רץ שרת בגרסה הקודמת, עצור אותו לפני הפעלת השרת החדש על אותו פורט או בחר פורט אחר.
+1. Extract the ZIP package from the releases page and run `CS2 Server Desk Web 1.3.0.exe`. If you closed the browser tab, reopen it from the tool's icon in the Windows notification area. [Download the latest release](../../releases/latest)
+2. In **Server setup**, choose a map, game mode, number of slots and bot settings. **Start server** begins the session.
+3. In **Session**, copy the connection command. In CS2, enable the developer console under **Settings → Game → Enable Developer Console**, open it and paste the command.
 
-## ניהול סשן
+On first launch, the tool searches your Steam libraries for CS2. You can select or change the installation folder in Server setup. If a server from a previous version is already running, stop it before starting the new server on the same port, or choose a different port.
 
-- **מפה ומצב משחק** אפשר להחליף בזמן שהשרת פעיל. **החלת חוקים ובוטים** מחילה את ההגדרות ומחליפה את הבוטים כדי שהכמות ורמת הקושי החדשות ייכנסו לתוקף.
-- **בוטים** בחר כמות לכל קבוצה עם המחוון או הזן ערך מדויק לידו. בשדה **נשק לבוטים** בחר **סכינים בלבד**, **אקדחים בלבד** או **כל הנשקים**. אם השרת פועל, לחץ על **החלת חוקים ובוטים**. מצב הנשק שקיבל השרת מופיע ב־**סשן נוכחי**.
-- **מקומות בשרת** אפשר לבקש עד 64. מצב **1 מול 60** מגדיר 64 מקומות, 60 בוטים בקבוצה שמולך ואיזון אוטומטי כבוי. אם כבר פועל שרת עם קיבולת אחרת, לחץ **הפעלה מחדש והחלת הגדרות** והתחבר שוב לקבוצה שבחרת. אם הקיבולת כבר מתאימה, אפשר ללחוץ **החלת חוקים ובוטים**. כשהמלאי ברמת הקושי שבחרת נגמר, אפשר להשלים מרמות סמוכות. עמוד הסשן מציג את הכמות המבוקשת, את הכמות שהמשחק קיבל ואת מספר הבוטים החיים כרגע.
-- **חיים לשחקן** בחר שחקן חי או בוט בלשונית **שחקנים** והחל ערך בין 1 ל־1000 HP. התוסף מוודא את זהות המשתתף ומחיל את הערך מחדש כשהוא מופיע באותו חיבור. אפשר להזין 100 כדי להחזיר את החיים לרמה הרגילה.
-- **מגבלות קבוצות** הגדירו קיבולת נפרדת ל־T ול־CT עם התוסף. 0 משאיר את כללי המשחק. שינוי המגבלה חוסם הצטרפויות חדשות מעבר אליה, ומשתתפים שכבר בקבוצה יכולים להישאר. במשחק הבסיס אפשר להגדיר הפרש גודל מותר ואיזון אוטומטי.
-- **רנטגן** אפשר להעתיק את פקודת הצפייה המובנית. עם התוסף אפשר גם להדליק ולכבות קווי מתאר לאימון שמופעלים עבור כל המשתתפים בסשן הפרטי. האפליקציה מנהלת תהליך שרת נפרד, ועותק המשחק הרגיל מופעל כרגיל במשך משחק רשמי.
-- **תחמושת** אפשר לבחור מצב רגיל, מלאי אינסופי עם טעינה, או ירי רצוף ללא טעינה. יש גם בקרות לאש ידידותית, כסף, זמן סיבוב, זמן הקפאה, סיום חימום והתחלת משחק מחדש.
-- **רימונים** הפעל **רימונים שנרכשו ללא הגבלה**, החל את החוקים וקנה את סוג הרימון שתרצה. התוסף מחדש את המלאי אחרי זריקה עד המוות או החלפת המפה. במצב **ללא טעינה**, CS2 שומר על הרימון במלאי.
+## Session Management
 
-## חיבור חברים דרך Radmin VPN
+- **Map and game mode** can be changed while the server is running. **Apply rules and bots** applies the settings and replaces the bots so that the new count and difficulty take effect.
+- **Bots:** choose a count for each team with the slider, or enter an exact value next to it. Under **Bot weapons**, choose **Knives only**, **Pistols only** or **All weapons**. If the server is running, click **Apply rules and bots**. The weapon mode accepted by the server is shown in **Session**.
+- **Server slots:** you can request up to 64. The **1 vs 60** preset sets 64 slots, 60 bots on the opposing team and turns off auto-balance. If a server with a different capacity is already running, click **Restart server and apply** and reconnect to the team you chose. If the capacity already matches, click **Apply rules and bots**. When the supply of bots at the selected difficulty runs out, the tool can fill from adjacent difficulty levels. The session page shows the requested count, the count accepted by the game and the number of bots currently alive.
+- **Player health:** select a live player or bot in the **Players** tab and apply a value between 1 and 1000 HP. The add-on verifies the participant's identity and reapplies the value when they respawn within the same connection. Enter 100 to restore normal health.
+- **Team limits:** set separate capacities for T and CT with the add-on. A value of 0 keeps the game's own rules. Changing a limit blocks new joins beyond it, while participants already on the team can stay. The base game also lets you set an allowed team-size difference and auto-balance.
+- **X-ray:** you can copy the built-in spectator command. With the add-on, you can also toggle training outlines, which apply to all participants in the private session. The app manages a separate server process, and your regular game client runs as usual during official matches.
+- **Ammunition:** choose normal mode, infinite reserve with reloading, or continuous fire without reloading. There are also controls for friendly fire, money, round time, freeze time, ending the warmup and restarting the match.
+- **Grenades:** enable **Unlimited purchased grenades**, apply the rules and buy the grenade type you want. The add-on restores the grenade after each throw until death or a map change. In **No reload** mode, CS2 keeps the grenade in the inventory.
 
-1. צור רשת פרטית ב־Radmin VPN וחבר אליה את המארח ואת החברים. כל המשתתפים צריכים גרסת משחק תואמת.
-2. בחר **Radmin VPN** בהגדרות השרת, לחץ **זיהוי** או הדבק את כתובת ה־IPv4 שמופיעה אצל המארח ב־Radmin. הזן סיסמת הצטרפות והפעל את השרת.
-3. לשליחת פרטי חיבור, העתק את הפקודה עם הסיסמה מתוך **חיבור מהיר**. הפקודה מתאימה גם למארח. אם Windows Firewall חוסם את החיבור, אפשר תעבורת UDP בפורט המשחק עבור `cs2.exe` של השרת במתאם Radmin.
-4. אם ההתחברות נדחית בגלל אירוח אנונימי או הגבלת LAN, צור טוקן שרת עבור App ID 730 בחשבון Steam המארח והזן אותו בשדה הטוקן לפני ההפעלה. לאחר סגירת האפליקציה יש להזין מחדש את סיסמת ההצטרפות והטוקן. [טוקן שרת של Steam](https://steamcommunity.com/dev/managegameservers) · [עזרה של Radmin VPN](https://www.radmin-vpn.com/help/index.html) · [הגבלת LAN של Steam](https://help.steampowered.com/en/faqs/view/58CB-73CB-1709-6182)
+## Playing with Friends over Radmin VPN
 
-## התקנת תוסף השרת
+1. Create a private network in Radmin VPN and connect the host and friends to it. All participants need a matching game version.
+2. Select **Radmin VPN** in Server setup, click **Detect** or paste the IPv4 address shown for the host in Radmin. Enter a join password and start the server.
+3. To share connection details, copy the command with the password from **Quick connect**. The same command works for the host. If Windows Firewall blocks the connection, allow UDP traffic on the game port for the server's `cs2.exe` on the Radmin adapter.
+4. If the connection is rejected because of anonymous hosting or a LAN restriction, create a server token for App ID 730 in the host's Steam account and enter it in the token field before starting. After closing the app, re-enter the join password and the token. [Steam server tokens](https://steamcommunity.com/dev/managegameservers) · [Radmin VPN help](https://www.radmin-vpn.com/help/index.html) · [Steam LAN restriction](https://help.steampowered.com/en/faqs/view/58CB-73CB-1709-6182)
 
-הכלי עובד עם ההתקנה הרגילה עבור הפעלה, מפות, בוטים וחוקי המשחק. פרופיל ההגדרות נשמר בחשבון Windows שלך.
+## Installing the Server Add-on
 
-כדי להפעיל גם רימונים חוזרים, HP אישי, מגבלות קבוצה קבועות וקווי מתאר באימון, הכן מופע שרת ייעודי עם `Prepare-AddonServer.ps1`. הסקריפט יוצר תיקייה חדשה באותו כונן, מקשר את נכסי המשחק הגדולים ומעתיק קובצי הרצה והגדרות. הוא מתקין את התוסף בתיקייה החדשה. לאחר כל עדכון גדול של CS2 הכינו מופע חדש מגרסת המשחק העדכנית ובחרו אותו באפליקציה.
+The tool works with a standard installation for launching the server, maps, bots and game rules. Your settings profile is saved in your Windows account.
 
-הורד את חבילת Windows של Metamod ואת חבילת CounterStrikeSharp for Windows **עם ה־Runtime**, בגרסאות שמתאימות ל־CS2 המקומי. הגרסאות ששימשו כאן הן Metamod build 1493 ו־CounterStrikeSharp 1.0.381. [Metamod build 1493](https://mms.alliedmods.net/mmsdrop/2.0/mmsource-2.0.0-git1493-windows.zip) · [CounterStrikeSharp 1.0.381](https://github.com/roflmuffin/CounterStrikeSharp/releases/tag/v1.0.381) · [התקנת CounterStrikeSharp](https://docs.cssharp.dev/docs/guides/getting-started.html)
+To enable grenade refills, individual HP, persistent team limits and training outlines, prepare a dedicated server instance with `Prepare-AddonServer.ps1`. The script creates a new folder on the same drive, links the large game assets and copies the executables and configuration files. It installs the add-on in the new folder. After every major CS2 update, prepare a new instance from the current game version and select it in the app.
 
-הרץ ב־PowerShell מתוך התיקייה שחילצת והזן את הנתיבים כשתתבקש.
+Download the Windows package of Metamod and the CounterStrikeSharp for Windows package **with Runtime**, in versions that match your local CS2. The versions used here are Metamod build 1493 and CounterStrikeSharp 1.0.381. [Metamod build 1493](https://mms.alliedmods.net/mmsdrop/2.0/mmsource-2.0.0-git1493-windows.zip) · [CounterStrikeSharp 1.0.381](https://github.com/roflmuffin/CounterStrikeSharp/releases/tag/v1.0.381) · [Installing CounterStrikeSharp](https://docs.cssharp.dev/docs/guides/getting-started.html)
+
+Run the following in PowerShell from the extracted folder and enter the paths when prompted:
 
 ```powershell
 .\Prepare-AddonServer.ps1 `
@@ -46,23 +48,15 @@
   -CounterStrikeSharpZip (Read-Host 'CounterStrikeSharp ZIP path')
 ```
 
-לאחר מכן בחר ב־**הגדרות שרת** את התיקייה שהסקריפט יצר.
+Then select the folder created by the script in **Server setup**.
 
-## בנייה מהמקור
+## Building from Source
 
-ב־Windows x64 אפשר לבנות את אפליקציית שולחן העבודה באמצעות `Build.ps1` וה־.NET Framework שמגיע עם Windows.
+On Windows x64, you can build the desktop app with `Build.ps1` and the .NET Framework included with Windows.
 
 ```powershell
 dotnet build .\addon\ServerDesk.csproj -c Release -o .\dist\addon
 powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Build.ps1
 ```
 
-לבניית התוסף נדרש .NET 10 SDK. הפעלת השרת משתמשת ב־`cs2.exe -dedicated`. ניהול השרת מתבצע באמצעות RCON מוגן בסיסמה אקראית לכל סשן. [תיעוד שרת ייעודי של Valve](https://developer.valvesoftware.com/wiki/Counter-Strike_2/Dedicated_Servers)
-
-## English quick start
-
-Extract the Windows ZIP, open `CS2 Server Desk Web 1.3.0.exe`, and select **English** in the top bar. The app searches your Steam libraries for CS2. In **Server setup**, you can also choose the folder that contains `game\bin\win64\cs2.exe`. Pick a map and mode, then click **Start server**. Adjust bot counts with the team sliders or exact number fields and choose **Bot weapons** for both teams. The **1 vs 60** preset reserves room for your player and can fill from nearby difficulties. Click **Restart server and apply** if the running server uses a different slot count. In **Session**, copy the connection command into the CS2 developer console. [Download the latest release](../../releases/latest)
-
-For friends, select **Radmin VPN**, detect the host's Radmin address, and set a join password. Everyone must join the same private Radmin network. The host may need to allow inbound UDP on the game port for the Radmin adapter. If Steam restricts the anonymous session to LAN clients, enter an App ID 730 server token. [Radmin help](https://www.radmin-vpn.com/help/index.html) · [Steam server tokens](https://steamcommunity.com/dev/managegameservers)
-
-Purchased grenade refills, individual HP, team caps, and training outlines use the bundled Server Desk add-on. Run the PowerShell example above with Windows builds of Metamod and CounterStrikeSharp with Runtime, then select the separate dedicated directory in Server setup.
+Building the add-on requires the .NET 10 SDK. The server is launched with `cs2.exe -dedicated`. Server management runs over RCON, protected by a random password generated for each session. [Valve dedicated server documentation](https://developer.valvesoftware.com/wiki/Counter-Strike_2/Dedicated_Servers)
